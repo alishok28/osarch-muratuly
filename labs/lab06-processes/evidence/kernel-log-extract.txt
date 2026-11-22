@@ -1,0 +1,41 @@
+$ journalctl -k --since "2 hours ago"
+ноя 22 12:30:07 lab01 kernel: input: HD-Audio Generic Line Out Surround as /devices/pci0000:00/0000:00:11.0/0000:01:01.0/sound/card0/input5
+ноя 22 12:30:07 lab01 kernel: input: HD-Audio Generic Line Out CLFE as /devices/pci0000:00/0000:00:11.0/0000:01:01.0/sound/card0/input6
+ноя 22 12:30:07 lab01 kernel: input: HD-Audio Generic Line Out Side as /devices/pci0000:00/0000:00:11.0/0000:01:01.0/sound/card0/input7
+ноя 22 12:30:07 lab01 kernel: mc: Linux media interface: v0.10
+ноя 22 12:30:07 lab01 kernel: videodev: Linux video capture interface: v2.00
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Found UVC 1.00 device VMware Virtual USB Video Device (0e0f:000b)
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 1 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 2 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 3 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 4 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 5 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 6 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 7 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 9 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 10 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: uvcvideo 2-1:1.0: Failed to query (GET_INFO) UVC error code control 11 on unit 1: -32 (exp. 1).
+ноя 22 12:30:07 lab01 kernel: usbcore: registered new interface driver uvcvideo
+ноя 22 12:30:07 lab01 kernel: EXT4-fs (nvme0n2p2): mounted filesystem 62f64981-fe8c-420b-9ea5-deebf96b9941 r/w with ordered data mode. Quota mode: none.
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.944:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=951 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.944:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=952 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.946:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=957 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.947:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=958 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.952:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="alsamixer" pid=961 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.954:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="babeld" pid=964 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.954:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Xorg" pid=959 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.954:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Xorg_wrap" pid=959 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: audit: type=1400 audit(1795350607.955:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=967 comm="apparmor_parser"
+ноя 22 12:30:07 lab01 kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+ноя 22 12:30:07 lab01 kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+ноя 22 12:30:07 lab01 kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+ноя 22 12:30:08 lab01 kernel: nvme nvme0: using unchecked data buffer
+ноя 22 12:30:08 lab01 kernel: block nvme0n1: No UUID available providing old NGUID
+ноя 22 12:30:08 lab01 kernel: NET: Registered PF_QIPCRTR protocol family
+ноя 22 12:30:08 lab01 kernel: loop0: detected capacity change from 0 to 8
+ноя 22 12:30:08 lab01 kernel: kauditd_printk_skb: 174 callbacks suppressed
+ноя 22 12:30:08 lab01 kernel: audit: type=1400 audit(1795350608.559:185): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1580 comm="apparmor_parser"
+ноя 22 12:56:07 lab01 kernel: e1000e 0000:02:00.0 enp2s0: NIC Link is Down
+ноя 22 12:56:12 lab01 kernel: e1000e 0000:02:00.0 enp2s0: NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None
+ноя 22 13:16:16 lab01 kernel: e1000e 0000:02:00.0 enp2s0: NIC Link is Down
+ноя 22 13:16:21 lab01 kernel: e1000e 0000:02:00.0 enp2s0: NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None

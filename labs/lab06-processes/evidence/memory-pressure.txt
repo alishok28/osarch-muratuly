@@ -1,0 +1,7 @@
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           1,6Gi       332Mi       1,1Gi       1,2Mi       254Mi       1,3Gi
+Swap:             0B          0B          0B
+$ ps -o pid,ppid,rss,vsz,cmd -C systemd-journald
+    PID    PPID   RSS    VSZ CMD
+    647       1 24468  58848 /usr/lib/systemd/systemd-journald
