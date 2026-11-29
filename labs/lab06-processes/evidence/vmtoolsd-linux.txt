@@ -1,0 +1,5 @@
+$ ps -o pid,ppid,rss,vsz,cmd -C vmtoolsd
+    PID    PPID   RSS    VSZ CMD
+   1128       1 12036 117840 /usr/bin/vmtoolsd
+open file descriptors:
+9
