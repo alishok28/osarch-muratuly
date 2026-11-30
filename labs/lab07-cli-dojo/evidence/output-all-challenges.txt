@@ -1,0 +1,128 @@
+===== #01 ===== 
+C:\lab07
+===== #02 ===== 
+desktop-8tujckm\mukhammadali
+===== #03 ===== 
+backup
+logs
+old
+===== #04 ===== 
+dojo started
+22:13:07.69
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   IPv4 Address. . . . . . . . . . . : 172.16.255.216(Preferred) 
+   Default Gateway . . . . . . . . . : 172.16.255.2
+   DNS Servers . . . . . . . . . . . : 172.16.255.2
+===== #07 ===== 
+
+---------- C:\DOJO\PROCS.TXT: 147
+===== #08 ===== 
+Notepad.exe                   2816 Console                    1    152,520 K
+Notepad.exe                   5604 Console                    1     21,560 K
+SUCCESS: The process with PID 2816 has been terminated.
+SUCCESS: The process with PID 5604 has been terminated.
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+        1 file(s) copied.
+ Volume in drive C has no label.
+ Volume Serial Number is E46F-8CC5
+
+ Directory of C:\dojo\logs
+
+11/30/2026  09:56 AM             1,071 app.log
+               1 File(s)          1,071 bytes
+
+ Directory of C:\dojo\backup
+
+11/30/2026  09:56 AM             1,071 app.log
+               1 File(s)          1,071 bytes
+               0 Dir(s)  36,381,368,320 bytes free
+===== #12 ===== 
+File Not Found
+===== #13 ===== 
+gateway OK  
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #16 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+dwm.exe                       1108 Console                    1    166,800 K
+Memory Compression            2144 Services                   0    224,992 K
+MsMpEng.exe                   3596 Services                   0    153,548 K
+svchost.exe                   5124 Services                   0     62,748 K
+sihost.exe                    4832 Console                    1     59,608 K
+explorer.exe                  6432 Console                    1    291,868 K
+svchost.exe                   7112 Console                    1     53,372 K
+SearchHost.exe                7196 Console                    1    142,144 K
+StartMenuExperienceHost.e     7232 Console                    1    184,584 K
+RuntimeBroker.exe             7304 Console                    1     82,096 K
+msedgewebview2.exe            7972 Console                    1    136,492 K
+msedgewebview2.exe            6948 Console                    1     80,136 K
+msedgewebview2.exe            8448 Console                    1    104,080 K
+TextInputHost.exe             8816 Console                    1    401,412 K
+OneDrive.exe                  9496 Console                    1     85,688 K
+ShellExperienceHost.exe       1320 Console                    1     84,684 K
+backgroundTaskHost.exe        4760 Console                    1     81,236 K
+taskhostw.exe                 9672 Console                    1     51,204 K
+ApplicationFrameHost.exe      8920 Console                    1     53,064 K
+WindowsTerminal.exe           9648 Console                    1    178,652 K
+===== #17 ===== 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       704
+  TCP    [::]:135               [::]:0                 LISTENING       704
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                    704 Services                   0     17,888 K
+===== #18 ===== 
+
+Pinging dojo.test [127.0.0.1] with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+Ping request could not find host dojo.test. Please check the name and try again.
+===== #19 ===== 
+C:\dojo\errors.txt 16 
+C:\dojo\notes.txt 27 
+C:\dojo\procs.txt 11390 
+C:\dojo\robocopy.log 9362 
+C:\dojo\scores.txt 51 
+C:\dojo\backup\app.log 1071 
+C:\dojo\logs\app.log 1071 
+===== #20 ===== 
+run1 exit code: 1 
+run2 exit code: 1 
+run3 exit code: 2 
+run4 exit code: 0 
