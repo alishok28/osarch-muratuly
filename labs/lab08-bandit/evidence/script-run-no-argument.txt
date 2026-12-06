@@ -1,0 +1,24 @@
+$ ./scripts/bandit.sh 
+Error: expected exactly one argument (the level number), got 0.
+Usage: bandit.sh <level>
+  <level>  Bandit level number, for example 0, 5 or 12
+exit code: 1
+
+$ ./scripts/bandit.sh abc
+Error: 'abc' is not a level number. Use digits only, for example: 5
+Usage: bandit.sh <level>
+  <level>  Bandit level number, for example 0, 5 or 12
+exit code: 1
+
+$ ./scripts/bandit.sh -3
+Error: '-3' is not a level number. Use digits only, for example: 5
+Usage: bandit.sh <level>
+  <level>  Bandit level number, for example 0, 5 or 12
+exit code: 1
+
+$ ./scripts/bandit.sh 1 2
+Error: expected exactly one argument (the level number), got 2.
+Usage: bandit.sh <level>
+  <level>  Bandit level number, for example 0, 5 or 12
+exit code: 1
+

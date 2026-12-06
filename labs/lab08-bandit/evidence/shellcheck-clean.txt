@@ -1,0 +1,8 @@
+$ shellcheck --version
+ShellCheck - shell script analysis tool
+version: 0.12.0
+license: GNU General Public License, version 3
+website: https://www.shellcheck.net
+
+$ shellcheck scripts/bandit.sh
+exit code: 0
