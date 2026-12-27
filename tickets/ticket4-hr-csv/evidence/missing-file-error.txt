@@ -1,0 +1,5 @@
+# Machine: DESKTOP-8TUJCKM, Microsoft Windows 11 Pro 10.0.26300, PowerShell 5.1.26100.10248
+PS> & 'C:\Temp\HR report\Build-StaffReport.ps1' -InputPath 'C:\nope\staff.csv' -OutputDir 'C:\Temp\HR report\output2'
+Error: Input file not found: C:\nope\staff.csv. Check the path and try again.
+exit code: 1
+Output folder created: False

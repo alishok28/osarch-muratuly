@@ -1,0 +1,18 @@
+# NOT a partner's computer. I had no partner for this ticket, so this is my own Windows 11 VM.
+# The script was written and first tested elsewhere (PowerShell 7 on Linux), then copied here.
+# It was started from an unrelated folder, and its own path contains a space.
+# Run: 2026-12-27 20:40:12
+# Machine: DESKTOP-8TUJCKM, Microsoft Windows 11 Pro 10.0.26300, PowerShell 5.1.26100.10248
+# Current folder: C:\Users\Public
+PS> & 'C:\Temp\HR report\Build-StaffReport.ps1' -InputPath 'C:\Temp\HR report\input\staff-raw.csv' -OutputDir 'C:\Temp\HR report\output'
+Rows in:                          34
+Blank rows:                       1
+Duplicates removed:               4
+People in the clean list:         29
+Rows flagged as unrepairable:     12
+Clean list:  C:\Temp\HR report\output\staff-clean.csv
+Report:      C:\Temp\HR report\output\staff-report.html
+exit code: 0
+SHA256 script: 60C4D3AE4D3597CDBD3024438CDCF70360612CD2CB4BFB43A096A810C7A14BBD
+SHA256 input:  FB7D208EF8036F985B7A2463BD506435D2CF71C278F648EC59DD17FA57043C73
+SHA256 clean:  E4CE711AD5D8115964F31EAB0117BE04B1E1E590CE8A713123045846225AA587

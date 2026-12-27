@@ -1,0 +1,67 @@
+# Machine: DESKTOP-8TUJCKM, Microsoft Windows 11 Pro 10.0.26300, PowerShell 5.1.26100.10248
+PS> Get-Help 'C:\Temp\HR report\Build-StaffReport.ps1' -Full
+
+NAME
+    C:\Temp\HR report\Build-StaffReport.ps1
+
+SYNOPSIS
+    Cleans the HR staff export and builds a report by department.
+
+
+SYNTAX
+    C:\Temp\HR report\Build-StaffReport.ps1 [-InputPath] <String> [-OutputDir] <String> [<CommonParameters>]
+
+
+DESCRIPTION
+    Reads the staff list, repairs names with broken encoding, normalises
+    names, emails, departments and dates, and removes duplicates by email.
+    A row that cannot be repaired is kept, marked CHECK and explained.
+    Nothing is dropped without being counted in the summary.
+
+    Writes two files to OutputDir:
+      staff-clean.csv    one row per person, with Status and Issues columns
+      staff-report.html  totals and staff grouped by department
+
+    Works in Windows PowerShell 5.1 and in PowerShell 7.
+
+
+PARAMETERS
+    -InputPath <String>
+        Path to the source CSV. The separator can be a comma, a semicolon or a tab.
+
+        Required?                    true
+        Position?                    1
+        Default value
+        Accept pipeline input?       false
+        Accept wildcard characters?  false
+
+    -OutputDir <String>
+        Directory for staff-clean.csv and staff-report.html. It is created if it
+        does not exist. Earlier versions of the two files are replaced.
+
+        Required?                    true
+        Position?                    2
+        Default value
+        Accept pipeline input?       false
+        Accept wildcard characters?  false
+
+    <CommonParameters>
+        This cmdlet supports the common parameters: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable, and OutVariable. For more information, see
+        about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
+
+INPUTS
+
+OUTPUTS
+
+NOTES
+
+
+        Exit codes: 0 = report built, 1 = nothing was built, see the message.
+
+    -------------------------- EXAMPLE 1 --------------------------
+
+    PS C:\>.\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+
+RELATED LINKS

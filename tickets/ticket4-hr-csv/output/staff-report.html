@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Staff report</title><style>
+body{font:15px/1.5 "Segoe UI",Arial,sans-serif;max-width:1000px;margin:32px auto;padding:0 16px;color:#1f2933}
+table{border-collapse:collapse;width:100%;margin:8px 0 28px}th,td{text-align:left;padding:6px 10px;border-bottom:1px solid #d5dbe1;vertical-align:top}
+th{background:#eef2f6}h2{margin-bottom:0}.totals{max-width:460px}.totals tr:last-child td{font-weight:600}
+</style></head><body><h1>Staff by department</h1>
+<p>Source: staff-raw.csv. Built: 2026-12-27 20:40.</p>
+<p>Rows in: 34. Blank rows: 1. Duplicates removed: 4. People in the list: 29. Rows to check: 12.</p>
+<h2>Totals</h2><div class="totals">
+<table><thead><tr><th>Department</th><th>People</th><th>To check</th></tr></thead><tbody>
+<tr><td>Accounting</td><td>5</td><td>2</td></tr>
+<tr><td>HR</td><td>5</td><td>0</td></tr>
+<tr><td>IT</td><td>5</td><td>2</td></tr>
+<tr><td>Logistics</td><td>1</td><td>1</td></tr>
+<tr><td>Management</td><td>2</td><td>0</td></tr>
+<tr><td>Marketing</td><td>5</td><td>3</td></tr>
+<tr><td>Sales</td><td>5</td><td>3</td></tr>
+<tr><td>No department</td><td>1</td><td>1</td></tr>
+<tr><td>Total</td><td>29</td><td>12</td></tr>
+</tbody></table>
+</div>
+<h2>Rows to check</h2><p>These could not be repaired automatically. They are also included in the lists below.</p>
+<table><thead><tr><th>Row in file</th><th>Name</th><th>Email</th><th>What to check</th></tr></thead><tbody>
+<tr><td>15</td><td>???? ????????</td><td>e.volkova@company.example</td><td>Name is damaged, the letters are lost</td></tr>
+<tr><td>34</td><td>Bolat Sagintayev</td><td>bolat.sagintayev@company.example</td><td>Position is empty</td></tr>
+<tr><td>19</td><td>Arman Bekov</td><td>arman.bekov@company.example</td><td>Hire date is invalid or can be read two ways: 05/06/2023</td></tr>
+<tr><td>20</td><td>Marat Dzhaksybekov</td><td>marat.d(at)company.example</td><td>Email is not valid: marat.d(at)company.example</td></tr>
+<tr><td>25</td><td>Yerlan Akhmetov</td><td>y.akhmetov@company.example</td><td>Email is shared by different names</td></tr>
+<tr><td>33</td><td>Aruzhan Kairatova</td><td>a.kairatova@company.example</td><td>Same name with another email, possible duplicate</td></tr>
+<tr><td>32</td><td>Aruzhan Kairatova</td><td>aruzhan.kairatova@company.example</td><td>Same name with another email, possible duplicate</td></tr>
+<tr><td>27, 28</td><td>Dina Orazova</td><td>dina.orazova@company.example</td><td>Duplicates disagree on department: Marketing or Sales</td></tr>
+<tr><td>17</td><td>Pavel Sidorov</td><td>pavel.sidorov@company.example</td><td>Hire date is invalid or can be read two ways: 2020-02-30</td></tr>
+<tr><td>14</td><td>Ruslan Tulegenov</td><td></td><td>Email is empty</td></tr>
+<tr><td>26</td><td>Yerbol Akhmetov</td><td>y.akhmetov@company.example</td><td>Email is shared by different names</td></tr>
+<tr><td>18</td><td>Kamila Yessenova</td><td>kamila.yessenova@company.example</td><td>Department is empty</td></tr>
+</tbody></table>
+<h2>Accounting (5)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>???? ????????</td><td>Accountant</td><td>e.volkova@company.example</td><td>2022-10-03</td><td>CHECK</td></tr>
+<tr><td>Bolat Sagintayev</td><td></td><td>bolat.sagintayev@company.example</td><td>2019-12-09</td><td>CHECK</td></tr>
+<tr><td>Madina Saparova</td><td>Senior accountant</td><td>madina.saparova@company.example</td><td>2020-09-14</td><td>OK</td></tr>
+<tr><td>Гүлнар Сейітқызы</td><td>Accountant</td><td>gulnar.seitkyzy@company.example</td><td>2018-05-21</td><td>OK</td></tr>
+<tr><td>Ольга Ким</td><td>Accountant</td><td>olga.kim@company.example</td><td>2023-08-21</td><td>OK</td></tr>
+</tbody></table>
+<h2>HR (5)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>Aliya Bekova</td><td>HR manager</td><td>aliya.bekova@company.example</td><td>2019-03-04</td><td>OK</td></tr>
+<tr><td>Saltanat Mukanova</td><td>HR specialist</td><td>saltanat.mukanova@company.example</td><td>2023-02-20</td><td>OK</td></tr>
+<tr><td>Zarina Smagulova</td><td>Trainer</td><td>zarina.smagulova@company.example</td><td>2024-09-02</td><td>OK</td></tr>
+<tr><td>Айгерим Төлегенова</td><td>Office manager</td><td>aigerim.tolegenova@company.example</td><td>2021-06-15</td><td>OK</td></tr>
+<tr><td>Асель Жумабаева</td><td>Recruiter</td><td>assel.zhumabayeva@company.example</td><td>2022-11-07</td><td>OK</td></tr>
+</tbody></table>
+<h2>IT (5)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>Alikhan Zhunusov</td><td>Developer</td><td>alikhan.zhunusov@company.example</td><td>2024-02-29</td><td>OK</td></tr>
+<tr><td>Arman Bekov</td><td>Support engineer</td><td>arman.bekov@company.example</td><td></td><td>CHECK</td></tr>
+<tr><td>Marat Dzhaksybekov</td><td>Developer</td><td>marat.d(at)company.example</td><td>2021-12-01</td><td>CHECK</td></tr>
+<tr><td>Timur Iskakov</td><td>Developer</td><td>timur.iskakov@company.example</td><td>2024-01-15</td><td>OK</td></tr>
+<tr><td>Нұрлан Әбдіров</td><td>System administrator</td><td>nurlan.abdirov@company.example</td><td>2018-11-05</td><td>OK</td></tr>
+</tbody></table>
+<h2>Logistics (1)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>Yerlan Akhmetov</td><td>Driver</td><td>y.akhmetov@company.example</td><td>2022-06-27</td><td>CHECK</td></tr>
+</tbody></table>
+<h2>Management (2)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>Daniyar Kasymov</td><td>Director</td><td>daniyar.kasymov@company.example</td><td>2017-01-12</td><td>OK</td></tr>
+<tr><td>Viktor Lee</td><td>Deputy director</td><td>viktor.lee@company.example</td><td>2017-06-01</td><td>OK</td></tr>
+</tbody></table>
+<h2>Marketing (5)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>Aruzhan Kairatova</td><td>Marketing manager</td><td>a.kairatova@company.example</td><td>2021-10-13</td><td>CHECK</td></tr>
+<tr><td>Aruzhan Kairatova</td><td>Marketing manager</td><td>aruzhan.kairatova@company.example</td><td>2021-10-13</td><td>CHECK</td></tr>
+<tr><td>Dana Nurpeisova</td><td>SMM specialist</td><td>dana.nurpeisova@company.example</td><td>2023-04-28</td><td>OK</td></tr>
+<tr><td>Dina Orazova</td><td>Copywriter</td><td>dina.orazova@company.example</td><td>2020-08-17</td><td>CHECK</td></tr>
+<tr><td>Жанна Ахметова</td><td>Designer</td><td>zhanna.akhmetova@company.example</td><td>2021-04-19</td><td>OK</td></tr>
+</tbody></table>
+<h2>Sales (5)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>Pavel Sidorov</td><td>Sales manager</td><td>pavel.sidorov@company.example</td><td></td><td>CHECK</td></tr>
+<tr><td>Ruslan Tulegenov</td><td>Sales manager</td><td></td><td>2023-07-10</td><td>CHECK</td></tr>
+<tr><td>Serik Omarov</td><td>Sales manager</td><td>serik.omarov@company.example</td><td>2022-02-03</td><td>OK</td></tr>
+<tr><td>Yerbol Akhmetov</td><td>Sales manager</td><td>y.akhmetov@company.example</td><td>2024-03-11</td><td>CHECK</td></tr>
+<tr><td>Игорь Петров</td><td>Sales manager</td><td>igor.petrov@company.example</td><td>2019-03-18</td><td>OK</td></tr>
+</tbody></table>
+<h2>No department (1)</h2>
+<table><thead><tr><th>Name</th><th>Position</th><th>Email</th><th>Hire date</th><th>Status</th></tr></thead><tbody>
+<tr><td>Kamila Yessenova</td><td>Assistant</td><td>kamila.yessenova@company.example</td><td>2024-05-06</td><td>CHECK</td></tr>
+</tbody></table>
+</body></html>
