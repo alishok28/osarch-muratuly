@@ -1,0 +1,50 @@
+--- /home/alishok/lab12/scripts/../evidence/linux-before.txt	2026-12-24 09:06:00.603737150 +0000
++++ /home/alishok/lab12/scripts/../evidence/linux-after.txt	2026-12-24 09:06:10.589747197 +0000
+@@ -1,8 +1,9 @@
+-# captured: 2026-12-24 09:06:00 UTC on lab01
++# captured: 2026-12-24 09:06:10 UTC on lab01
+ $ cut -d: -f1,3,4,5,6,7 /etc/passwd | sort
+ _apt:42:65534::/nonexistent:/usr/sbin/nologin
+ _chrony:989:989:Chrony Daemon:/var/lib/chrony:/usr/sbin/nologin
+ alishok:1000:1000:alishok:/home/alishok:/bin/bash
++asel-test:1001:1002:Asel Test:/home/asel-test:/bin/bash
+ backup:34:34:backup:/var/backups:/usr/sbin/nologin
+ bin:2:2:bin:/bin:/usr/sbin/nologin
+ daemon:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+@@ -36,6 +37,7 @@
+ _ssh:x:102:
+ adm:x:4:syslog,alishok
+ alishok:x:1000:
++asel-test:x:1002:
+ audio:x:29:
+ backup:x:34:
+ bin:x:2:
+@@ -55,6 +57,7 @@
+ irc:x:39:
+ kmem:x:15:
+ kvm:x:992:
++lab-staff:x:1001:asel-test
+ landscape:x:106:
+ list:x:38:
+ lp:x:7:
+@@ -93,9 +96,16 @@
+ voice:x:22:
+ www-data:x:33:
+ $ ls -ld /home/* /srv/*
+-ls: cannot access '/srv/*': No such file or directory
+-drwxr-x--- 9 alishok alishok 4096 Dec 24 09:02 /home/alishok
++drwxr-x--- 9 alishok   alishok   4096 Dec 24 09:02 /home/alishok
++drwx------ 2 asel-test asel-test 4096 Dec 24 09:06 /home/asel-test
++drwxrws--- 2 root      lab-staff 4096 Dec 24 09:06 /srv/lab-staff
+ $ id asel-test
+-id: 'asel-test': no such user
++uid=1001(asel-test) gid=1002(asel-test) groups=1002(asel-test),1001(lab-staff)
+ $ sudo chage -l asel-test
+-chage: user 'asel-test' does not exist in /etc/passwd
++Last password change					: password must be changed
++Password expires					: password must be changed
++Password inactive					: password must be changed
++Account expires						: never
++Minimum number of days between password change		: 0
++Maximum number of days between password change		: 42
++Number of days of warning before password expires	: 7

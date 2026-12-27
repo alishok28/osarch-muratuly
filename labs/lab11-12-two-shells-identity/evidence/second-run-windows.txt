@@ -1,0 +1,4 @@
+=== Windows: second run with the same input ===
+PS> .\onboard.ps1 -UserName asel-test -FullName "Asel Test"
+Error: user 'asel-test' already exists. Nothing was changed. Choose another username or remove the old account first.
+exit code: 1

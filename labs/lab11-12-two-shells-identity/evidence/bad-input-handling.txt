@@ -1,0 +1,28 @@
+$ ./tool.sh abc
+Unknown action 'abc'. Use: ./tool.sh disk, logs or users. Run without arguments for the menu.
+exit code: 1
+$ menu input: abc, 2, /nope, 0
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Invalid choice 'abc'. Enter a number from 0 to 4.
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Directory '/nope' not found. Enter an existing directory, for example /var/log.
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+
+=== Windows ===
+Unknown action 'abc'. Use: .\tool.ps1 disk, logs or users. Run without arguments for the menu.
+exit code: 1

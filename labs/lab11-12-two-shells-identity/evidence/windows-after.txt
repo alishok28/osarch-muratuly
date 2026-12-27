@@ -1,0 +1,130 @@
+# captured: 2026-12-27 20:21:17 on DESKTOP-8TUJCKM
+PS> Get-LocalUser
+
+Name               Enabled FullName  PasswordExpires      
+----               ------- --------  ---------------      
+Administrator        False                                
+asel-test             True Asel Test                      
+DefaultAccount       False                                
+Guest                False                                
+Mukhammadali          True                                
+WDAGUtilityAccount   False           12/15/2026 3:22:42 PM
+
+
+
+PS> Get-LocalGroup
+
+Name                               
+----                               
+Access Control Assistance Operators
+Administrators                     
+Agent Users                        
+Backup Operators                   
+Cryptographic Operators            
+Device Owners                      
+Distributed COM Users              
+Event Log Readers                  
+Guests                             
+Hyper-V Administrators             
+IIS_IUSRS                          
+LabStaff                           
+Network Configuration Operators    
+OpenSSH Users                      
+Performance Log Users              
+Performance Monitor Users          
+Power Users                        
+Remote Desktop Users               
+Remote Management Users            
+Replicator                         
+System Managed Accounts Group      
+User Mode Hardware Operators       
+Users                              
+
+
+
+PS> net localgroup Administrators
+Alias name     Administrators
+Comment        Administrators have complete and unrestricted access to the computer/domain
+
+Members
+
+-------------------------------------------------------------------------------
+Administrator
+Mukhammadali
+The command completed successfully.
+
+PS> net localgroup Users
+Alias name     Users
+Comment        Users are prevented from making accidental or intentional system-wide changes and can run most applications
+
+Members
+
+-------------------------------------------------------------------------------
+asel-test
+NT AUTHORITY\Authenticated Users
+NT AUTHORITY\INTERACTIVE
+The command completed successfully.
+
+PS> net localgroup LabStaff
+Alias name     LabStaff
+Comment        Lab staff: access to the shared folder only
+
+Members
+
+-------------------------------------------------------------------------------
+asel-test
+The command completed successfully.
+
+PS> icacls C:\LabStaff
+C:\LabStaff DESKTOP-8TUJCKM\LabStaff:(OI)(CI)(M)
+            BUILTIN\Administrators:(OI)(CI)(F)
+            NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+PS> icacls C:\LabHomes\asel-test
+C:\LabHomes\asel-test DESKTOP-8TUJCKM\asel-test:(OI)(CI)(M)
+                      BUILTIN\Administrators:(OI)(CI)(F)
+                      NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+PS> net user asel-test
+User name                    asel-test
+Full Name                    Asel Test
+Comment                      Created by onboard.ps1
+User's comment               
+Country/region code          000 (System Default)
+Account active               Yes
+Account expires              Never
+
+Password last set            12/27/2026 8:21:18 PM
+Password expires             2/7/2027 8:21:18 PM
+Password changeable          12/27/2026 8:21:18 PM
+Password required            Yes
+User may change password     Yes
+
+Workstations allowed         All
+Logon script                 
+User profile                 
+Home directory               C:\LabHomes\asel-test
+Last logon                   Never
+
+Logon hours allowed          All
+
+Local Group Memberships      *LabStaff             *Users                
+Global Group memberships     *None                 
+The command completed successfully.
+
+PS> ([ADSI]'WinNT://./asel-test,user').PasswordExpired.Value   # 1 = must change password at next logon
+1
+PS> net accounts
+Force user logoff how long after time expires?:       Never
+Minimum password age (days):                          0
+Maximum password age (days):                          42
+Minimum password length:                              0
+Length of password history maintained:                None
+Lockout threshold:                                    10
+Lockout duration (minutes):                           10
+Lockout observation window (minutes):                 10
+Computer role:                                        WORKSTATION
+The command completed successfully.
+

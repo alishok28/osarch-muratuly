@@ -1,0 +1,87 @@
+Script started on 2026-12-24 06:39:22+00:00 [COMMAND="./tool.sh" TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="207" LINES="64"]
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Choose [0-4]: 1
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1,3M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  9,8G  5,1G  4,3G  55% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs                              814M     0  814M   0% /tmp
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n3p2                     1,7G  227M  1,4G  14% /boot
+/dev/nvme0n3p1                     952M  6,6M  945M   1% /boot/efi
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-networkd.service
+none                               1,0M     0  1,0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8,0K  163M   1% /run/user/1000
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Choose [0-4]: 2
+Path: /var/log
+25165824	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-000000000000df87-00065fe60577cf25.journal
+25165824	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system.journal
+16777216	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-0000000000007578-00065e1ab250736c.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000@dbd531011c2945969d1f88874aa3ccde-000000000000df98-00065fe60623d026.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000@dbd531011c2945969d1f88874aa3ccde-000000000000d2e9-00065fc86a5d51c1.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000@dbd531011c2945969d1f88874aa3ccde-000000000000758d-00065e1ab33958c6.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-000000000000d2d8-00065fc86a4d2add.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-0000000000006766-00065e19df69d8df.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-0000000000004994-00065e19ccb000fa.journal
+Warning: some directories in '/var/log' could not be read. Run with sudo to include them.
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Choose [0-4]: 3
+дек 24 06:32:38 lab01 systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
+дек 24 06:32:38 lab01 systemd[1]: Finished apt-daily-upgrade.service - Daily apt upgrade and clean activities.
+дек 24 06:32:38 lab01 systemd[1]: apt-daily-upgrade.service: Consumed 1.199s CPU time over 1.257s wall clock time, 60.6M memory peak.
+дек 24 06:33:18 lab01 chronyd[1310]: [0;1;38:5:185m[0;1;39m[0;1;38:5:185mSystem clock interference detected (another NTP client?)[0m
+дек 24 06:34:34 lab01 chronyd[1310]: [0;1;38:5:185m[0;1;39m[0;1;38:5:185mSystem clock interference detected (another NTP client?)[0m
+дек 24 06:37:40 lab01 chronyd[1310]: [0;1;38:5:185m[0;1;39m[0;1;38:5:185mSystem clock interference detected (another NTP client?)[0m
+дек 24 06:38:55 lab01 sudo[15351]: pam_unix(sudo:session): session opened for user root(uid=0) by alishok(uid=1000)
+дек 24 06:38:55 lab01 sudo[15351]: alishok : TTY=/dev/pts/0 ; PWD=/home/alishok/lab11/scripts ; USER=root ; COMMAND=/usr/bin/apt install -y shellcheck
+дек 24 06:38:59 lab01 dbus-daemon[1195]: [system] Activating via systemd: service name='org.freedesktop.PackageKit' unit='packagekit.service' requested by ':1.233' (uid=0 pid=15428 comm="/usr/bin/gdbus call --system --dest org.freedeskto" label="unconfined")
+дек 24 06:38:59 lab01 systemd[1]: Starting packagekit.service - PackageKit Daemon...
+дек 24 06:38:59 lab01 PackageKit[15432]: [0;38:5:245m[0;1;31m[0;38:5:245mdaemon start[0m
+дек 24 06:38:59 lab01 dbus-daemon[1195]: [system] Successfully activated service 'org.freedesktop.PackageKit'
+дек 24 06:38:59 lab01 systemd[1]: Started packagekit.service - PackageKit Daemon.
+дек 24 06:38:59 lab01 kernel: [0;1;39m[0;1;31m[0;1;39maudit: type=1400 audit(1798094339.296:218): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=15445 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0[0m
+дек 24 06:38:59 lab01 kernel: [0;1;39m[0;1;31m[0;1;39maudit: type=1400 audit(1798094339.296:219): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=15445 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0[0m
+дек 24 06:38:59 lab01 kernel: [0;1;39m[0;1;31m[0;1;39maudit: type=1400 audit(1798094339.296:220): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=15445 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0[0m
+дек 24 06:38:59 lab01 kernel: [0;1;39m[0;1;31m[0;1;39maudit: type=1400 audit(1798094339.296:221): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=15445 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0[0m
+дек 24 06:38:59 lab01 kernel: [0;1;39m[0;1;31m[0;1;39maudit: type=1400 audit(1798094339.296:222): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=15445 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0[0m
+дек 24 06:38:59 lab01 kernel: [0;1;39m[0;1;31m[0;1;39maudit: type=1400 audit(1798094339.296:223): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=15445 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0[0m
+дек 24 06:39:03 lab01 sudo[15351]: pam_unix(sudo:session): session closed for user root
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Choose [0-4]: 4
+ 06:39:42 up 12:19,  2 users,  load average: 0,10, 0,04, 0,01
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+alishok  pts/0    172.16.255.1     06:16    6.00s  0.15s   ?    script -c ./tool.sh ../evidence/session-bash.txt
+alishok  tty1     -                Вт20   26:38   0.06s  0.06s -bash
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Choose [0-4]: 0
+
+Script done on 2026-12-24 06:39:43+00:00 [COMMAND_EXIT_CODE="0"]

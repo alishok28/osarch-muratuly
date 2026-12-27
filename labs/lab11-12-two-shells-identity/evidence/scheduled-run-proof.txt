@@ -1,0 +1,96 @@
+=== Linux: crontab ===
+* * * * * (date; /home/alishok/lab11/scripts/tool.sh disk) >> /home/alishok/lab11/evidence/cron-output.txt 2>&1
+=== journal ===
+дек 24 06:42:01 lab01 CRON[24317]: (alishok) CMD ((date; /home/alishok/lab11/scripts/tool.sh disk) >> /home/alishok/lab11/evidence/cron-output.txt 2>&1)
+дек 24 06:43:01 lab01 CRON[24325]: (alishok) CMD ((date; /home/alishok/lab11/scripts/tool.sh disk) >> /home/alishok/lab11/evidence/cron-output.txt 2>&1)
+дек 24 06:44:01 lab01 CRON[24331]: (alishok) CMD ((date; /home/alishok/lab11/scripts/tool.sh disk) >> /home/alishok/lab11/evidence/cron-output.txt 2>&1)
+дек 24 06:45:01 lab01 CRON[24340]: (alishok) CMD ((date; /home/alishok/lab11/scripts/tool.sh disk) >> /home/alishok/lab11/evidence/cron-output.txt 2>&1)
+дек 24 06:46:01 lab01 CRON[24346]: (alishok) CMD ((date; /home/alishok/lab11/scripts/tool.sh disk) >> /home/alishok/lab11/evidence/cron-output.txt 2>&1)
+дек 24 06:47:01 lab01 CRON[24352]: (alishok) CMD ((date; /home/alishok/lab11/scripts/tool.sh disk) >> /home/alishok/lab11/evidence/cron-output.txt 2>&1)
+=== output (first 2 runs) ===
+чт 24 дек 2026 06:42:01 UTC
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1,3M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  9,8G  5,1G  4,3G  55% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs                              814M     0  814M   0% /tmp
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n3p2                     1,7G  227M  1,4G  14% /boot
+/dev/nvme0n3p1                     952M  6,6M  945M   1% /boot/efi
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-networkd.service
+none                               1,0M     0  1,0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8,0K  163M   1% /run/user/1000
+чт 24 дек 2026 06:43:01 UTC
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1,3M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  9,8G  5,1G  4,3G  55% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   34K  223K  14% /sys/firmware/efi/efivars
+tmpfs                              814M     0  814M   0% /tmp
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n3p2                     1,7G  227M  1,4G  14% /boot
+/dev/nvme0n3p1                     952M  6,6M  945M   1% /boot/efi
+none                               1,0M     0  1,0M   0% /run/credentials/systemd-networkd.service
+none                               1,0M     0  1,0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8,0K  163M   1% /run/user/1000
+
+=== Windows: scheduled task ===
+
+
+Execute   : powershell.exe
+Arguments : -NoProfile -ExecutionPolicy RemoteSigned -Command "& { Get-Date -Format s; C:\lab11\scripts\tool.ps1 disk } | Out-File C:\lab11\evidence\task-output.txt -Append -Encoding utf8"
+
+
+
+=== last run ===
+
+
+LastRunTime    : 12/24/2026 1:36:22 PM
+LastTaskResult : 0
+
+
+
+=== output ===
+2026-12-24T13:33:22
+
+Name UsedGB FreeGB Root
+---- ------ ------ ----
+C     26.52  36.34 C:\ 
+D      7.94      0 D:\ 
+E      0.02   1.97 E:\ 
+
+
+
+2026-12-24T13:34:22
+
+Name UsedGB FreeGB Root
+---- ------ ------ ----
+C     26.52  36.34 C:\ 
+D      7.94      0 D:\ 
+E      0.02   1.97 E:\ 
+
+
+
+2026-12-24T13:35:22
+
+Name UsedGB FreeGB Root
+---- ------ ------ ----
+C     26.52  36.34 C:\ 
+D      7.94      0 D:\ 
+E      0.02   1.97 E:\ 
+
+
+
+2026-12-24T13:36:22
+
+Name UsedGB FreeGB Root
+---- ------ ------ ----
+C     26.52  36.34 C:\ 
+D      7.94      0 D:\ 
+E      0.02   1.97 E:\ 
+
+
+

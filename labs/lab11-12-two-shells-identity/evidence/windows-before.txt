@@ -1,0 +1,86 @@
+# captured: 2026-12-27 20:20:38 on DESKTOP-8TUJCKM
+PS> Get-LocalUser
+
+Name               Enabled FullName PasswordExpires      
+----               ------- -------- ---------------      
+Administrator        False                               
+DefaultAccount       False                               
+Guest                False                               
+Mukhammadali          True                               
+WDAGUtilityAccount   False          12/15/2026 3:22:42 PM
+
+
+
+PS> Get-LocalGroup
+
+Name                               
+----                               
+Access Control Assistance Operators
+Administrators                     
+Agent Users                        
+Backup Operators                   
+Cryptographic Operators            
+Device Owners                      
+Distributed COM Users              
+Event Log Readers                  
+Guests                             
+Hyper-V Administrators             
+IIS_IUSRS                          
+Network Configuration Operators    
+OpenSSH Users                      
+Performance Log Users              
+Performance Monitor Users          
+Power Users                        
+Remote Desktop Users               
+Remote Management Users            
+Replicator                         
+System Managed Accounts Group      
+User Mode Hardware Operators       
+Users                              
+
+
+
+PS> net localgroup Administrators
+Alias name     Administrators
+Comment        Administrators have complete and unrestricted access to the computer/domain
+
+Members
+
+-------------------------------------------------------------------------------
+Administrator
+Mukhammadali
+The command completed successfully.
+
+PS> net localgroup Users
+Alias name     Users
+Comment        Users are prevented from making accidental or intentional system-wide changes and can run most applications
+
+Members
+
+-------------------------------------------------------------------------------
+NT AUTHORITY\Authenticated Users
+NT AUTHORITY\INTERACTIVE
+The command completed successfully.
+
+PS> net localgroup LabStaff
+group does not exist
+PS> icacls C:\LabStaff
+folder does not exist
+PS> icacls C:\LabHomes\asel-test
+folder does not exist
+PS> net user asel-test
+user does not exist
+PS> ([ADSI]'WinNT://./asel-test,user').PasswordExpired.Value   # 1 = must change password at next logon
+user does not exist
+PS> net accounts
+Force user logoff how long after time expires?:       Never
+Minimum password age (days):                          0
+Maximum password age (days):                          42
+Minimum password length:                              0
+Length of password history maintained:                None
+Lockout threshold:                                    10
+Lockout duration (minutes):                           10
+Lockout observation window (minutes):                 10
+Computer role:                                        WORKSTATION
+The command completed successfully.
+

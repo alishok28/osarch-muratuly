@@ -1,0 +1,152 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261224132407
+Username: DESKTOP-8TUJCKM\Mukhammadali
+RunAs User: DESKTOP-8TUJCKM\Mukhammadali
+Configuration Name: 
+Machine: DESKTOP-8TUJCKM (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 6504
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\lab11\evidence\session-powershell.txt
+PS C:\lab11\scripts> .\tool.ps1
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+
+Name UsedGB FreeGB Root
+---- ------ ------ ----
+C     26.51  36.34 C:\ 
+D      7.94      0 D:\ 
+E      0.02   1.97 E:\
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+
+   Length FullName                                                                                   
+   ------ --------                                                                                   
+333715784 C:\Windows\System32\Microsoft-Edge-WebView\msedge.dll                                      
+100663296 C:\Windows\System32\catroot2\{F750E6C3-38EE-11D1-85E5-00C04FC295EE}\catdb                  
+ 91918648 C:\Windows\System32\SecureBootUpdates\BucketConfidenceData.cab                             
+ 83903832 C:\Windows\System32\OneDriveSetup.exe                                                      
+ 50707024 C:\Windows\System32\DriverStore\FileRepository\vm3d.inf_arm64_31c9d2cbb09a7460\vm3dgl64.dll
+ 47621120 C:\Windows\System32\edgehtml.dll                                                           
+ 41755136 C:\Windows\System32\mshtml.dll                                                             
+ 40074320 C:\Windows\System32\DriverStore\FileRepository\vm3d.inf_arm64_31c9d2cbb09a7460\vm3dgl.dll  
+ 34908160 C:\Windows\System32\Windows.UI.Xaml.dll                                                    
+ 32998401 C:\Windows\System32\Microsoft-Edge-WebView\resources.pak
+Warning: some directories in 'C:\Windows\System32' could not be read. Run as administrator to include them.
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Directory 'C:\nope' not found. Enter an existing directory, for example C:\Windows.
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+
+TimeCreated              Id LevelDisplayName ProviderName                                             
+-----------              -- ---------------- ------------                                             
+12/24/2026 1:19:47 PM    19 Information      Microsoft-Windows-WindowsUpdateClient                    
+12/24/2026 1:19:40 PM    43 Information      Microsoft-Windows-WindowsUpdateClient                    
+12/24/2026 1:19:34 PM    44 Information      Microsoft-Windows-WindowsUpdateClient                    
+12/24/2026 1:17:46 PM    16 Information      Microsoft-Windows-Kernel-General                         
+12/24/2026 1:13:19 PM  1808 Information      Microsoft-Windows-TPM-WMI                                
+12/24/2026 1:12:47 PM  7040 Information      Service Control Manager                                  
+12/24/2026 1:10:23 PM 10016 Warning          Microsoft-Windows-DistributedCOM                         
+12/24/2026 1:10:23 PM 10016 Warning          Microsoft-Windows-DistributedCOM                         
+12/24/2026 1:10:21 PM  7023 Error            Service Control Manager                                  
+12/24/2026 1:10:21 PM 10016 Warning          Microsoft-Windows-DistributedCOM                         
+12/24/2026 1:08:48 PM  1025 Information      Microsoft-Windows-TPM-WMI                                
+12/24/2026 1:08:42 PM  7040 Information      Service Control Manager                                  
+12/24/2026 1:08:37 PM  1282 Information      Microsoft-Windows-TPM-WMI                                
+12/24/2026 1:08:26 PM  1014 Warning          Microsoft-Windows-DNS-Client                             
+12/24/2026 1:08:26 PM  7001 Information      Microsoft-Windows-Winlogon                               
+12/24/2026 1:08:24 PM  1038 Information      Microsoft-Windows-TPM-WMI                                
+12/24/2026 1:08:24 PM  1041 Information      Microsoft-Windows-TPM-WMI                                
+12/24/2026 1:08:23 PM    18 Information      TPM                                                      
+12/24/2026 1:08:22 PM  2042 Error            Microsoft-Windows-Windows Firewall With Advanced Security
+12/24/2026 1:08:21 PM  2042 Error            Microsoft-Windows-Windows Firewall With Advanced Security
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+Invalid choice 'abc'. Enter a number from 0 to 4.
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+PS C:\lab11\scripts> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261224132517
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261224133011
+Username: DESKTOP-8TUJCKM\Mukhammadali
+RunAs User: DESKTOP-8TUJCKM\Mukhammadali
+Configuration Name: 
+Machine: DESKTOP-8TUJCKM (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 6504
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\lab11\evidence\session-powershell.txt
+PS C:\lab11\scripts> .\tool.ps1
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+ USERNAME              SESSIONNAME        ID  STATE   IDLE TIME  LOGON TIME
+>mukhammadali          console             1  Active      none   12/24/2026 1:08 PM
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+PS C:\lab11\scripts> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261224133038
+**********************

@@ -1,0 +1,4 @@
+=== Linux: second run with the same input ===
+$ sudo ./onboard.sh asel-test "Asel Test"
+Error: user 'asel-test' already exists (uid 1001). Nothing was changed. Choose another username or remove the old account first.
+exit code: 1

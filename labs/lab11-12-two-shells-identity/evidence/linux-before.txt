@@ -1,0 +1,101 @@
+# captured: 2026-12-24 09:06:00 UTC on lab01
+$ cut -d: -f1,3,4,5,6,7 /etc/passwd | sort
+_apt:42:65534::/nonexistent:/usr/sbin/nologin
+_chrony:989:989:Chrony Daemon:/var/lib/chrony:/usr/sbin/nologin
+alishok:1000:1000:alishok:/home/alishok:/bin/bash
+backup:34:34:backup:/var/backups:/usr/sbin/nologin
+bin:2:2:bin:/bin:/usr/sbin/nologin
+daemon:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+dhcpcd:997:997:DHCP Client Daemon:/usr/lib/dhcpcd:/bin/false
+fwupd-refresh:985:985:Firmware update daemon:/var/lib/fwupd:/usr/sbin/nologin
+games:5:60:games:/usr/games:/usr/sbin/nologin
+irc:39:39:ircd:/run/ircd:/usr/sbin/nologin
+landscape:102:106::/var/lib/landscape:/usr/sbin/nologin
+list:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+lp:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:8:8:mail:/var/mail:/usr/sbin/nologin
+man:6:12:man:/var/cache/man:/usr/sbin/nologin
+messagebus:996:996:System Message Bus:/nonexistent:/usr/sbin/nologin
+news:9:9:news:/var/spool/news:/usr/sbin/nologin
+nobody:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+polkitd:988:988:User for polkitd:/:/usr/sbin/nologin
+proxy:13:13:proxy:/bin:/usr/sbin/nologin
+root:0:0:root:/root:/bin/bash
+sshd:984:65534:sshd user:/run/sshd:/usr/sbin/nologin
+sync:4:65534:sync:/bin:/bin/sync
+sys:3:3:sys:/dev:/usr/sbin/nologin
+syslog:100:103::/nonexistent:/usr/sbin/nologin
+systemd-network:998:998:systemd Network Management:/:/usr/sbin/nologin
+systemd-resolve:990:990:systemd Resolver:/:/usr/sbin/nologin
+tcpdump:986:986:tcpdump:/nonexistent:/usr/sbin/nologin
+uucp:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+uuidd:101:104::/run/uuidd:/usr/sbin/nologin
+www-data:33:33:www-data:/var/www:/usr/sbin/nologin
+$ getent group | sort
+_chrony:x:989:
+_ssh:x:102:
+adm:x:4:syslog,alishok
+alishok:x:1000:
+audio:x:29:
+backup:x:34:
+bin:x:2:
+cdrom:x:24:alishok
+clock:x:993:
+crontab:x:987:
+daemon:x:1:
+dhcpcd:x:997:
+dialout:x:20:
+dip:x:30:alishok
+disk:x:6:
+fax:x:21:
+floppy:x:25:
+fwupd-refresh:x:985:
+games:x:60:
+input:x:995:
+irc:x:39:
+kmem:x:15:
+kvm:x:992:
+landscape:x:106:
+list:x:38:
+lp:x:7:
+lxd:x:101:alishok
+mail:x:8:
+man:x:12:
+messagebus:x:996:
+news:x:9:
+nogroup:x:65534:
+operator:x:37:
+plugdev:x:46:alishok
+polkitd:x:988:
+proxy:x:13:
+rdma:x:105:
+render:x:991:
+root:x:0:
+sasl:x:45:
+sgx:x:994:
+shadow:x:42:
+src:x:40:
+staff:x:50:
+sudo:x:27:alishok
+sys:x:3:
+syslog:x:103:
+systemd-journal:x:999:
+systemd-network:x:998:
+systemd-resolve:x:990:
+tape:x:26:
+tcpdump:x:986:
+tty:x:5:
+users:x:100:alishok
+utmp:x:43:
+uucp:x:10:
+uuidd:x:104:
+video:x:44:
+voice:x:22:
+www-data:x:33:
+$ ls -ld /home/* /srv/*
+ls: cannot access '/srv/*': No such file or directory
+drwxr-x--- 9 alishok alishok 4096 Dec 24 09:02 /home/alishok
+$ id asel-test
+id: 'asel-test': no such user
+$ sudo chage -l asel-test
+chage: user 'asel-test' does not exist in /etc/passwd

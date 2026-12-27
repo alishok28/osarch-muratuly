@@ -1,0 +1,19 @@
+
+1) Disk usage
+2) Ten largest files
+3) Last 20 log entries
+4) Logged-on users
+0) Exit
+find: ‘/var/log/private’: Permission denied
+find: ‘/var/log/chrony’: Permission denied
+25165824	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-000000000000df87-00065fe60577cf25.journal
+25165824	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system.journal
+16777216	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-0000000000007578-00065e1ab250736c.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000@dbd531011c2945969d1f88874aa3ccde-000000000000df98-00065fe60623d026.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000@dbd531011c2945969d1f88874aa3ccde-000000000000d2e9-00065fc86a5d51c1.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000@dbd531011c2945969d1f88874aa3ccde-000000000000758d-00065e1ab33958c6.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/user-1000.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-000000000000d2d8-00065fc86a4d2add.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-0000000000006766-00065e19df69d8df.journal
+8388608	/var/log/journal/c828e0c822ef468cb1983412fbe5d388/system@dbd531011c2945969d1f88874aa3ccde-0000000000004994-00065e19ccb000fa.journal
+Error: line 18, command: sed -n '1,10p'

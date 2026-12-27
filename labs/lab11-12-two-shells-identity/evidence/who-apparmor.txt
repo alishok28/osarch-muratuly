@@ -1,0 +1,27 @@
+$ who
+1000     seat0        2026-12-22 20:18
+1000     tty1         2026-12-22 20:18
+$ w
+ 06:21:02 up 12:00,  2 users,  load average: 0,00, 0,00, 0,00
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+alishok  pts/0    172.16.255.1     06:16    1.00s  0.07s   ?    w
+alishok  tty1     -                Вт20    7:58   0.06s  0.06s -bash
+$ journalctl
+дек 24 06:16:14 lab01 kernel: audit: type=1400 audit(1798092974.710:200): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14755 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+дек 24 06:16:14 lab01 kernel: audit: type=1400 audit(1798092974.710:201): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14755 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+дек 24 06:16:14 lab01 kernel: audit: type=1400 audit(1798092974.710:202): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14755 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+дек 24 06:16:14 lab01 kernel: audit: type=1400 audit(1798092974.710:203): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14755 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+дек 24 06:16:14 lab01 kernel: audit: type=1400 audit(1798092974.710:204): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14755 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+дек 24 06:16:14 lab01 kernel: audit: type=1400 audit(1798092974.710:205): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14755 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+дек 24 06:20:01 lab01 kernel: audit: type=1400 audit(1798093201.328:206): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14948 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:20:01 lab01 kernel: audit: type=1400 audit(1798093201.328:207): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14948 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:20:01 lab01 kernel: audit: type=1400 audit(1798093201.328:208): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14948 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:20:01 lab01 kernel: audit: type=1400 audit(1798093201.328:209): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14948 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:20:01 lab01 kernel: audit: type=1400 audit(1798093201.328:210): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14948 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:20:01 lab01 kernel: audit: type=1400 audit(1798093201.328:211): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14948 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:21:02 lab01 kernel: audit: type=1400 audit(1798093262.090:212): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14990 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:21:02 lab01 kernel: audit: type=1400 audit(1798093262.090:213): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14990 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:21:02 lab01 kernel: audit: type=1400 audit(1798093262.090:214): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14990 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:21:02 lab01 kernel: audit: type=1400 audit(1798093262.090:215): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14990 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:21:02 lab01 kernel: audit: type=1400 audit(1798093262.090:216): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=14990 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+дек 24 06:21:02 lab01 kernel: audit: type=1400 audit(1798093262.090:217): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=14990 comm="who" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0

@@ -1,0 +1,9 @@
+=== Linux: second run with the same input ===
+$ sudo ./onboard.sh asel-test "Asel Test"
+Error: user 'asel-test' already exists (uid 1001). Nothing was changed. Choose another username or remove the old account first.
+exit code: 1
+
+=== Windows: second run with the same input ===
+PS> .\onboard.ps1 -UserName asel-test -FullName "Asel Test"
+Error: user 'asel-test' already exists. Nothing was changed. Choose another username or remove the old account first.
+exit code: 1

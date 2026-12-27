@@ -1,0 +1,60 @@
++ # captured: 2026-12-27 20:21:17 on DESKTOP-8TUJCKM
++ Name               Enabled FullName  PasswordExpires      
++ ----               ------- --------  ---------------      
++ Administrator        False                                
++ asel-test             True Asel Test                      
++ DefaultAccount       False                                
++ Guest                False                                
++ Mukhammadali          True                                
++ WDAGUtilityAccount   False           12/15/2026 3:22:42 PM
++ LabStaff                           
++ asel-test
++ Alias name     LabStaff
++ Comment        Lab staff: access to the shared folder only
++ Members
++ -------------------------------------------------------------------------------
++ asel-test
++ C:\LabStaff DESKTOP-8TUJCKM\LabStaff:(OI)(CI)(M)
++             BUILTIN\Administrators:(OI)(CI)(F)
++             NT AUTHORITY\SYSTEM:(OI)(CI)(F)
++ Successfully processed 1 files; Failed processing 0 files
++ C:\LabHomes\asel-test DESKTOP-8TUJCKM\asel-test:(OI)(CI)(M)
++                       BUILTIN\Administrators:(OI)(CI)(F)
++                       NT AUTHORITY\SYSTEM:(OI)(CI)(F)
++ Successfully processed 1 files; Failed processing 0 files
++ User name                    asel-test
++ Full Name                    Asel Test
++ Comment                      Created by onboard.ps1
++ User's comment               
++ Country/region code          000 (System Default)
++ Account active               Yes
++ Account expires              Never
++ Password last set            12/27/2026 8:21:18 PM
++ Password expires             2/7/2027 8:21:18 PM
++ Password changeable          12/27/2026 8:21:18 PM
++ Password required            Yes
++ User may change password     Yes
++ Workstations allowed         All
++ Logon script                 
++ User profile                 
++ Home directory               C:\LabHomes\asel-test
++ Last logon                   Never
++ Logon hours allowed          All
++ Local Group Memberships      *LabStaff             *Users                
++ Global Group memberships     *None                 
++ The command completed successfully.
++ 1
++ The command completed successfully.
+- # captured: 2026-12-27 20:20:38 on DESKTOP-8TUJCKM
+- Name               Enabled FullName PasswordExpires      
+- ----               ------- -------- ---------------      
+- Administrator        False                               
+- DefaultAccount       False                               
+- Guest                False                               
+- Mukhammadali          True                               
+- WDAGUtilityAccount   False          12/15/2026 3:22:42 PM
+- group does not exist
+- folder does not exist
+- folder does not exist
+- user does not exist
+- user does not exist

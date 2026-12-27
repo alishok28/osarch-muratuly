@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+trap 'echo "Error: line $LINENO, command: $BASH_COMMAND" >&2' ERR
+
+show_disk() {
+    df -h
+}
+
+show_largest() {
+    echo "TOshow_largest() {
+    local path
+    read -r -p "Path: " path
+
+    if [[ ! -d "$path" ]]; then
+        echo "Directory '$path' not found. Enter an existing directory, for example /var/log.
+" >&2
+        return 0
+    fi
+
+    find Directory '$path' not found. Enter an existing directory, for example /var/log. -type f -printf '%s\t%p\n' | sort -rn | Directory '$path' not found. Enter an existing directory, for example /var/loshow_largest() {
+    local path
+    read -r -p "Path: " path
+
+    if [[ ! -d "$path" ]]; then
+        echo "Directory '$path' not found. Enter an existing directory, for example /var/log." >&2
+        return 0
+    fi
+
+    find "$path" -type f -printf '%s\t%p\n' | sort -rn | sed -n '1,10p'
+}
+}DO"
+}
+
+show_logs() {
+    journalctl -n 20 --no-pager
+}
+
+show_users() {
+     w
+}
+
+while true; do
+    printf '\n1) Disk usage\n2) Ten largest files\n3) Last 20 log entries\n4) Logged-on users\n0) Exit\n'
+    read -r -p "Choose [0-4]: " choice || exit 0
+    case "$choice" in
+        1) show_disk ;;
+        2) show_largest ;;
+        3) show_logs ;;
+        4) show_users ;;
+        0) exit 0 ;;
+        *) echo "Invalid choice '$choice'. Enter a number from 0 to 4." >&2 ;;
+    esac
+done
